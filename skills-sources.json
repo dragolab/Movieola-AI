@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "self": {
+    "name": "movieola-ai",
+    "repo": "https://github.com/dragolab/Movieola-AI.git",
+    "remote": "origin",
+    "branch": "main",
+    "notes": "Repository GitHub principale di Movieola AI (Drago Labs)."
+  },
+  "customSkills": [
+    "skills/core/movieola-workflow"
+  ],
+  "defaultExclude": [
+    ".git",
+    ".github",
+    ".venv",
+    ".venv-df",
+    "venv",
+    "node_modules",
+    "__pycache__"
+  ],
+  "upstreams": [
+    {
+      "id": "ghost-editor",
+      "repo": "https://github.com/kurbaitaev/ghost-editor.git",
+      "branch": "main",
+      "lastCommit": "68584c7",
+      "updatedAt": "2026-12-14",
+      "exclude": [".git", ".venv-df", ".venv", "venv", "node_modules", "__pycache__"],
+      "skills": [
+        { "name": "ghost-editor", "source": ".", "target": "skills/core/ghost-editor" }
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "repo": "https://github.com/heygen-com/hyperframes.git",
+      "branch": "main",
+      "lastCommit": "e0600e1",
+      "updatedAt": "2026-12-14",
+      "skills": [
+        { "name": "hyperframes", "source": "skills/hyperframes", "target": "skills/core/hyperframes" },
+        { "name": "hyperframes-cli", "source": "skills/hyperframes-cli", "target": "skills/core/hyperframes-cli" },
+        { "name": "motion-doctrine", "source": ".agents/skills/motion-doctrine", "target": "skills/core/motion-doctrine" },
+        { "name": "cut-the-curve", "source": ".agents/skills/cut-the-curve", "target": "skills/core/cut-the-curve" },
+        { "name": "seam-craft", "source": ".agents/skills/seam-craft", "target": "skills/core/seam-craft" },
+        { "name": "captions-overlay", "source": ".agents/skills/captions-overlay", "target": "skills/core/captions-overlay" },
+        { "name": "hyperframes-registry", "source": "skills/hyperframes-registry", "target": "skills/extra/hyperframes-registry" },
+        { "name": "media-use", "source": "skills/media-use", "target": "skills/extra/media-use" },
+        { "name": "slideshow", "source": "skills/slideshow", "target": "skills/extra/slideshow" },
+        { "name": "style-sampling", "source": "skills/style-sampling", "target": "skills/extra/style-sampling" },
+        { "name": "reverse-any-video", "source": "skills/reverse-any-video", "target": "skills/extra/reverse-any-video" },
+        { "name": "remotion-to-hyperframes", "source": "skills/remotion-to-hyperframes", "target": "skills/extra/remotion-to-hyperframes" },
+        { "name": "figma", "source": "skills/figma", "target": "skills/extra/figma" },
+        { "name": "changelog-video", "source": ".agents/skills/changelog-video", "target": "skills/extra/changelog-video" },
+        { "name": "oversized-cursor", "source": ".agents/skills/oversized-cursor", "target": "skills/extra/oversized-cursor" }
+      ]
+    },
+    {
+      "id": "ffmpeg-skill",
+      "repo": "https://github.com/kajisho5/ffmpeg-skill.git",
+      "branch": "main",
+      "lastCommit": "f282621",
+      "updatedAt": "2026-12-14",
+      "exclude": [".git", ".github", ".claude", "skills", "tests", "node_modules", "__pycache__"],
+      "skills": [
+        { "name": "ffmpeg-skill", "source": ".", "target": "skills/core/ffmpeg-skill" }
+      ]
+    },
+    {
+      "id": "claude-shorts",
+      "repo": "https://github.com/AgriciDaniel/claude-shorts.git",
+      "branch": "main",
+      "lastCommit": "a369fad",
+      "updatedAt": "2026-12-14",
+      "exclude": [".git", ".github", "node_modules", "__pycache__"],
+      "skills": [
+        { "name": "shorts", "source": ".", "target": "skills/core/shorts" }
+      ]
+    },
+    {
+      "id": "iart-tiktok-video-skills",
+      "repo": "https://github.com/iart-ai/tiktok-video-skills.git",
+      "branch": "main",
+      "lastCommit": "",
+      "updatedAt": "2026-12-14",
+      "skills": [
+        { "name": "caption-animation", "source": "skills/caption-animation", "target": "skills/core/caption-animation" },
+        { "name": "short-form-video", "source": "skills/short-form-video", "target": "skills/core/short-form-video" },
+        { "name": "countdown-video", "source": "skills/countdown-video", "target": "skills/extra/countdown-video" }
+      ]
+    },
+    {
+      "id": "iart-youtube-video-skills",
+      "repo": "https://github.com/iart-ai/youtube-video-skills.git",
+      "branch": "main",
+      "lastCommit": "",
+      "updatedAt": "2026-12-14",
+      "skills": [
+        { "name": "audiogram", "source": "skills/audiogram", "target": "skills/extra/audiogram" },
+        { "name": "youtube-intro-outro", "source": "skills/youtube-intro-outro", "target": "skills/extra/youtube-intro-outro" }
+      ]
+    },
+    {
+      "id": "iart-kinetic-typography-skills",
+      "repo": "https://github.com/iart-ai/kinetic-typography-skills.git",
+      "branch": "main",
+      "lastCommit": "",
+      "updatedAt": "2026-12-14",
+      "skills": [
+        { "name": "kinetic-typography", "source": "skills/kinetic-typography", "target": "skills/core/kinetic-typography" }
+      ]
+    },
+    {
+      "id": "iart-lower-thirds-skills",
+      "repo": "https://github.com/iart-ai/lower-thirds-skills.git",
+      "branch": "main",
+      "lastCommit": "",
+      "updatedAt": "2026-12-14",
+      "skills": [
+        { "name": "lower-thirds", "source": "skills/lower-thirds", "target": "skills/extra/lower-thirds" }
+      ]
+    }
+  ]
+}

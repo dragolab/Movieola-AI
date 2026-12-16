@@ -1,0 +1,18 @@
+{
+  "name": "movieola-ai",
+  "version": "0.1.0-beta",
+  "description": "Movieola AI — Universal AI video editing suite with core/extra skills, general and per-brand guidelines, portable FFmpeg/Ghost Editor/HyperFrames pipeline scripts, and automated QA.",
+  "author": {
+    "name": "Drago Labs",
+    "url": "https://github.com/dragolab"
+  },
+  "homepage": "https://github.com/dragolab/Movieola-AI",
+  "repository": "https://github.com/dragolab/Movieola-AI",
+  "skills": [
+    "./skills/core",
+    "./skills/extra"
+  ],
+  "agents": [
+    "./agents/reel-qa.md"
+  ]
+}

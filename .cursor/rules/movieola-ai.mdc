@@ -1,0 +1,8 @@
+---
+description: Movieola AI video editing guidelines, brand precedence, and QA workflow
+alwaysApply: true
+---
+
+Follow `AGENTS.md`, `rules/AGENTS.md`, and `guidelines/GENERAL.md` for all video editing tasks.
+Always load the active brand profile from `brands/<brand>/GUIDELINES.md` and `brands/<brand>/brand.json` before editing.
+Start with `skills/core/movieola-workflow/SKILL.md` and run `scripts/qa_reel.py` before every final render.

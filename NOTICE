@@ -1,0 +1,38 @@
+Movieola AI
+Copyright 2026 Drago Labs
+
+This product includes original workflow skills, guidelines, QA tooling, and installers
+developed by Drago Labs, licensed under the Apache License, Version 2.0.
+
+This distribution also bundles third-party open-source skills under their respective
+licenses (retained inside each skill directory):
+
+1. ghost-editor
+   Source: https://github.com/kurbaitaev/ghost-editor
+   License: MIT License (Copyright (c) 2026 kurbaitaev)
+   Includes bundled fonts under SIL Open Font License 1.1 and MediaPipe Face Landmarker
+   under Apache License 2.0 (Copyright Google LLC).
+
+2. HyperFrames skills (hyperframes, hyperframes-cli, hyperframes-registry, media-use,
+   slideshow, style-sampling, reverse-any-video, remotion-to-hyperframes, figma,
+   motion-doctrine, cut-the-curve, seam-craft, captions-overlay, changelog-video,
+   oversized-cursor)
+   Source: https://github.com/heygen-com/hyperframes
+   License: Apache License, Version 2.0 (Copyright 2026 HeyGen, Inc.)
+
+3. ffmpeg-skill
+   Source: https://github.com/kajisho5/ffmpeg-skill
+   License: MIT License (Copyright (c) 2026 kajisho5)
+
+4. claude-shorts (shorts)
+   Source: https://github.com/AgriciDaniel/claude-shorts
+   License: MIT License (Copyright (c) 2026 Daniel Agrici)
+
+5. iArt Motion Skills (caption-animation, short-form-video, countdown-video, audiogram,
+   youtube-intro-outro, kinetic-typography, lower-thirds)
+   Sources:
+     - https://github.com/iart-ai/tiktok-video-skills
+     - https://github.com/iart-ai/youtube-video-skills
+     - https://github.com/iart-ai/kinetic-typography-skills
+     - https://github.com/iart-ai/lower-thirds-skills
+   License: MIT License (Copyright (c) 2026 iart.ai)

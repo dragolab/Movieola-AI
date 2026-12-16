@@ -1,0 +1,81 @@
+{
+  "id": "_template",
+  "name": "Stile base",
+  "sector": "Generale / Creator",
+  "language": "it",
+  "website": "",
+  "allowedExtraUrls": [],
+  "colors": {
+    "primary": "#00719C",
+    "accent": "#5EC9F5",
+    "lightBg": "#F4F7F9",
+    "darkInk": "#171D21",
+    "alertBg": "#991B1B",
+    "captionBg": "#00719C",
+    "captionInk": "#FFFFFF",
+    "overlayBg": "rgba(14, 19, 24, 0.84)"
+  },
+  "customColors": [],
+  "fonts": {
+    "display": "Plus Jakarta Sans",
+    "body": "Inter"
+  },
+  "delivery": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "crfPreview": 23,
+    "crfFinal": 17,
+    "safeZone": {
+      "minY": 220,
+      "maxY": 1440
+    }
+  },
+  "captions": {
+    "style": "highlighter",
+    "size": 58,
+    "y": 1345,
+    "maxWordsPerGroup": 3,
+    "maxChars": 22,
+    "stripDarkBox": true
+  },
+  "audio": {
+    "voiceTargetLufs": -16,
+    "finalTargetLufs": -14,
+    "stripArtificialSfx": true,
+    "music": null,
+    "eqFilter": "highpass=f=80,equalizer=f=220:t=q:w=1.2:g=1.5,equalizer=f=450:t=q:w=1.5:g=-1.5,equalizer=f=3200:t=q:w=1.4:g=2,deesser=i=0.3,acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=7"
+  },
+  "polish": {
+    "maskRiseDuration": 0.38,
+    "normalFadeIn": 0.28,
+    "normalFadeOut": 0.36,
+    "alertFadeIn": 0.16,
+    "alertFadeOut": 0.28,
+    "captionLeadIn": 0.32
+  },
+  "post": {
+    "assetsDir": "",
+    "markFile": "",
+    "logoFullFile": "",
+    "outroFile": "",
+    "outroHorizontalFile": "",
+    "bugFromSec": 4.5,
+    "bugWidthPct": 10,
+    "bugXPercent": 5,
+    "bugYPermille": 125,
+    "bugOpacity": 0.92,
+    "bugCornerRadius": 64,
+    "outroStartSec": 0.0,
+    "outroDurationSec": 5.0,
+    "outroFadeSec": 0.5,
+    "outroGainDb": "0dB"
+  },
+  "qa": {
+    "forbidEmDash": true,
+    "requireNoSkippedWords": true,
+    "minFaceVisibilityPct": 65,
+    "minCardFontSizePx": 64,
+    "maxWordsPerCardLine": 4
+  }
+}

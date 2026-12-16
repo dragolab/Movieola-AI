@@ -1,0 +1,22 @@
+# Local environments & dependencies
+.venv/
+.venv-*/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Client / private brand profiles (keep only _template in Git)
+brands/*
+!brands/_template/
+!brands/_template/**
+
+# Temporary renders & OS files
+build/
+finals/
+*.mp4
+*.mov
+*.wav
+*.m4a
+.DS_Store
+Thumbs.db
