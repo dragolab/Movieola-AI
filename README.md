@@ -12,7 +12,10 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-00719C.svg" alt="License: Apache 2.0" /></a>
   <img src="https://img.shields.io/badge/Skills-13_Core_%2B_13_Extra-616E79.svg" alt="Skills: 13 Core + 13 Extra" />
   <img src="https://img.shields.io/badge/Harnesses-Antigravity_%7C_Claude_Code_%7C_Codex_%7C_Cursor_%7C_Gemini_%7C_OpenCode-2F363B.svg" alt="Multi-Harness" />
+  <a href="https://github.com/dragolab/Movieola-Studio"><img src="https://img.shields.io/badge/Desktop_App-Movieola_Studio-0099CC.svg" alt="Movieola Studio Desktop App" /></a>
 </p>
+
+> **Cerchi l'app desktop visuale?** Scarica **[Movieola Studio](https://github.com/dragolab/Movieola-Studio)** — interfaccia grafica per Windows, macOS e Linux con timeline multi-traccia, modalità prompt rapida, Brand Studio, estrattore clip, FFmpeg/Python inclusi e installazione automatica in 1 clic di questo plugin.
 
 ---
 
@@ -22,8 +25,8 @@
 
 - **26 skill di montaggio video** divise in **`core`** (13 skill essenziali) ed **`extra`** (13 skill per formati speciali e import).
 - **Linee guida a 2 livelli:** regole generali sempre valide (`guidelines/GENERAL.md` + `rules/AGENTS.md`) + profili personalizzabili per ogni cliente/brand (`brands/<brand>/GUIDELINES.md` + `brand.json`).
-- **Pipeline portatile end-to-end:** script parametrizzati via `brand.json` (preparazione, pulizia audio DeepFilterNet + EQ/LUFS, polish HTML seek-safe per HyperFrames, watermark/sigla e validatore automatico pre-render `qa_reel.py`).
-- **Subagent dedicato di QA (`agents/reel-qa.md`):** controlla trascrizione, safe zone 9:16, assenza di parole inventate e contact sheet visivi prima del render definitivo.
+- **Pipeline portatile end-to-end:** script parametrizzati via `brand.json` (preparazione, pulizia audio DeepFilterNet + EQ/LUFS, polish HTML seek-safe per HyperFrames, watermark/sigla e validatore automatico pre-render `qa_video.py`).
+- **Subagent dedicato di QA (`agents/video-qa.md`):** controlla trascrizione, safe zone multi-formato (`16:9`, `9:16`, `1:1`, `4:5`), assenza di parole inventate e contact sheet visivi prima del render definitivo.
 - **Compatibilità universale multi-harness:** funziona su Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, OpenCode e qualsiasi harness compatibile con lo standard `AGENTS.md` / `SKILL.md`.
 - **Updater dichiarativo (`skills-sources.json`):** aggiorna sia Movieola AI da GitHub sia le singole skill upstream dalle rispettive repository ufficiali senza sovrascrivere le tue skill custom.
 
@@ -43,7 +46,7 @@ Movieola-AI/
 ├── .claude-plugin/plugin.json      # Manifest plugin Claude Code
 ├── .cursor/rules/movieola-ai.mdc   # Regola sempre attiva per Cursor
 ├── rules/AGENTS.md                 # Regole operative sempre attive nel plugin
-├── agents/reel-qa.md               # Subagent dedicato al controllo qualità
+├── agents/video-qa.md              # Subagent dedicato al controllo qualità multi-formato
 ├── guidelines/
 │   └── GENERAL.md                  # Linee guida generali di montaggio (valide per tutti i brand)
 ├── brands/
@@ -63,7 +66,7 @@ Movieola-AI/
 │   ├── polish_html.py              # Dissolvenze seek-safe, rimozione SFX/riquadri, sync sottotitoli
 │   ├── post.sh                     # Overlay logo + sigla finale con crossfade e gain da brand.json
 │   ├── contact.py                  # Generatore contact sheet 6x2 da approval.html
-│   └── qa_reel.py                  # Validatore automatico pre-render per reel.json
+│   └── qa_video.py                 # Validatore automatico pre-render (con copia retrocompatibile qa_reel.py)
 ├── skills-sources.json             # Lockfile dichiarativo (self + 8 repository upstream)
 ├── install.ps1 / install.sh        # Installer universali multi-harness (Windows / macOS / Linux)
 ├── update.ps1 / update.sh          # Updater modulo principale + singole skill upstream
