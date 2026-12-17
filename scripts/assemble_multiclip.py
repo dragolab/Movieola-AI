@@ -1018,6 +1018,7 @@ def main() -> int:
     ap.add_argument("--quality", choices=["preview", "final"], default="preview")
     ap.add_argument("--title", default="", help="Nome file di output (senza estensione)")
     ap.add_argument("--out", default="", help="Percorso completo di output .mp4")
+    ap.add_argument("--captions", default="", help="JSON con parole collocate sulla timeline e stile (sottotitoli bruciati)")
     args = ap.parse_args()
 
     project_dir = Path(args.project).resolve() if args.project else Path.cwd()
@@ -1095,6 +1096,14 @@ def main() -> int:
                 brand_mark,
                 out_mp4,
             )
+            if args.captions and os.path.isfile(args.captions):
+                # Sottotitoli con lo stile scelto, impressi dopo il montaggio
+                from captions_burn import burn as burn_captions
+
+                print("[INFO] Applico i sottotitoli...", flush=True)
+                captioned = os.path.join(tmp, "captioned.mp4")
+                if burn_captions(out_mp4, args.captions, captioned, crf) == 0 and os.path.isfile(captioned):
+                    shutil.move(captioned, out_mp4)
             # Contact sheet & exit
             sheet_path = str(build_dir / "review-multiclip.jpg")
             step_sec = max(1.0, total_dur / 9.0)

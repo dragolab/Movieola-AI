@@ -1,6 +1,6 @@
 {
   "name": "movieola-ai",
-  "version": "0.1.0-beta",
+  "version": "0.2.0-beta",
   "description": "Movieola AI — Universal AI video editing suite (core + extra skills, brand profiles, portable pipeline & QA).",
   "contextFileName": "GEMINI.md"
 }

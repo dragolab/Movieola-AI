@@ -1,6 +1,6 @@
 {
   "name": "movieola-ai",
-  "version": "0.1.0-beta",
+  "version": "0.2.0-beta",
   "description": "Movieola AI — Universal AI video editing suite with core/extra skills, general and per-brand guidelines, portable FFmpeg/Ghost Editor/HyperFrames pipeline scripts, and automated QA.",
   "author": {
     "name": "Drago Labs",

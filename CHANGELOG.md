@@ -2,6 +2,10 @@
 
 Schema: ogni modifica incrementa la beta (`beta-0.N` = semver `0.N.0-beta`).
 
+## beta-0.2 — 2026-12-17
+- Nuovo `scripts/captions_burn.py`: sottotitoli con stile (font inclusi Montserrat / Inter / Bangers, colori, contorno o riquadro, posizione, parole per riga, parola evidenziata o "pop") impressi con libass.
+- `assemble_multiclip.py`: nuovo argomento `--captions <json>` per applicare i sottotitoli dopo il render della timeline NLE (usato dall'esportazione multi-formato di Movieola Studio).
+
 ## beta-0.1 — 2026-12-15
 - Versione beta iniziale del pacchetto (`plugin.json`, `gemini-extension.json`).
 - Script bash: `env.sh` definisce un interprete `python` portabile (python3 / `py -3`).
