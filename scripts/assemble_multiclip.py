@@ -819,6 +819,8 @@ def render_from_nle_timeline(
         print(f"[INFO] V1 clip {idx + 1}/{len(v1_clips)}: {os.path.basename(c['path'])}", flush=True)
         d = render_nle_visual_clip(c, seg_out, width, height, fps, bg_color)
         tr = c.get("transitionIn") or "none"
+        if tr not in ("fade", "slide"):
+            tr = "none"  # valori sconosciuti (es. "cut"): taglio netto, la durata resta quella della timeline
         tr_d = float(c.get("transitionDur") or 0.35)
         v1_segs.append((seg_out, d, tr, tr_d))
         cursor += d

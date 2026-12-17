@@ -2,6 +2,9 @@
 
 Schema: ogni modifica incrementa la beta (`beta-0.N` = semver `0.N.0-beta`).
 
+## beta-0.3 — 2026-12-18
+- `assemble_multiclip.py`: i valori di transizione sconosciuti (es. `"cut"`) vengono trattati come taglio netto invece che come dissolvenza, così la durata esportata resta quella della timeline.
+
 ## beta-0.2 — 2026-12-17
 - Nuovo `scripts/captions_burn.py`: sottotitoli con stile (font inclusi Montserrat / Inter / Bangers, colori, contorno o riquadro, posizione, parole per riga, parola evidenziata o "pop") impressi con libass.
 - `assemble_multiclip.py`: nuovo argomento `--captions <json>` per applicare i sottotitoli dopo il render della timeline NLE (usato dall'esportazione multi-formato di Movieola Studio).
